@@ -534,7 +534,7 @@
         },
       ],
       output: {
-        stav: "V prodeji na Etsy",
+        stav: "Neaktivní",
         první_prodej: true,
         recenze: "5★",
         propojené_stránky: 13,
@@ -543,13 +543,7 @@
         pohledy: "30+",
         výpočet_provizí: "automatický",
       },
-      extra: [
-        {
-          link: "https://www.etsy.com/listing/4531801892/real-estate-agent-notion-templatecrm",
-          label: "Zobrazit na Etsy",
-          note: "Produkt je živý na Etsy, má první prodej a 5★ recenzi.",
-        },
-      ],
+      extra: [],
     },
     "p-bot": {
       title: "Solana trading bot: výzkum a automatizace s AI agentem",
@@ -596,7 +590,7 @@
       title: "Komerční banka",
       kind: "Zkušenosti · Pracovník klientského kontaktního centra",
       input: [
-        ["Období", "07/2026 – současnost"],
+        ["Období", "07/2026 – 12/2026"],
         ["Typ", "Zaměstnání"],
         ["Pozice", "Pracovník klientského kontaktního centra"],
       ],
@@ -604,9 +598,9 @@
         {
           label: "Co dělám",
           list: [
-            "Telefonicky oslovuji klienty kvůli převodu na nové internetové bankovnictví, až 100 hovorů denně.",
-            "Převod s klientem dokončím přímo po telefonu, nebo mu domluvím schůzku s bankéřem.",
-            "Komunikuji se soukromými klienty, podnikateli i firmami a pracuji v interních systémech banky.",
+            "Telefonicky jsem oslovoval klienty kvůli převodu na nové internetové bankovnictví, až 100 hovorů denně.",
+            "Převod jsem s klientem dokončil přímo po telefonu, nebo mu domluvil schůzku s bankéřem.",
+            "Komunikoval jsem se soukromými klienty, podnikateli i firmami a pracoval v interních systémech banky.",
           ],
         },
       ],
